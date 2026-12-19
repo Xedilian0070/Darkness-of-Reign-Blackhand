@@ -1,0 +1,45 @@
+{
+  "edition": "Test 8 / Blackhand 0.8 focus test (GOG base)",
+  "executable": {
+    "path": "dkreign.exe",
+    "size": 3852288,
+    "before_sha256": "0a4cb66129108d625a54eaba641210090dc842162816ea935ea7e37da3c50361",
+    "after_sha256": "4a13a42ce89187e7654cff9db45bc67a827758e77dfe156febe62c3ac8ad1278",
+    "edits": [
+      {
+        "offset": 2195325,
+        "before": 0,
+        "after": 10
+      }
+    ]
+  },
+  "renderer": {
+    "path": "ddraw.dll",
+    "sha256": "55347b815ea2110103085738f2acaa8047cca8a4a9ec59ec31e211b0309da084",
+    "size": 1638400
+  },
+  "display": {
+    "path": "dxcfg.ini",
+    "known_sha256": [
+      "d27b443b1fe8e51203a3c3b9d531c7e59712e353d5dd9c74fa329693bca3cb4b",
+      "f9b960a63d157b38accb50ef10d3ffd64f2f363564e1381fe5df44a63b96575a",
+      "8727e4a308bdce7dae66284fe512c5c49df25933782073a073425651bed54a18"
+    ],
+    "after_sha256": "8727e4a308bdce7dae66284fe512c5c49df25933782073a073425651bed54a18",
+    "lines": [
+      "[dxcfg]",
+      "display=desktop",
+      "presentation=windowed",
+      "aspect=disabled",
+      "scaling=fit",
+      "vsync=application",
+      "gamma=1.0",
+      "anisotropic=application",
+      "antialiasing=application"
+    ]
+  },
+  "required": [
+    "dark/graphics/SPRITES.FTG",
+    "dark/deftxtex/Units.txt"
+  ]
+}
